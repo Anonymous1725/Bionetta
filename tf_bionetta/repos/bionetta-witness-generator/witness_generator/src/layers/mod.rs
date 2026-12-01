@@ -1,0 +1,13 @@
+pub mod add_padding;
+pub mod avg_pool2d;
+pub mod batch_norms;
+pub mod conv2d;
+pub mod dense;
+pub mod depthwise_conv;
+pub mod ed_light_conv2d;
+pub mod global_avg2d;
+pub mod l2_unit_normalization;
+pub mod precision_incr;
+pub mod se_heavy;
+pub mod squeeze;
+pub mod tensor_add;

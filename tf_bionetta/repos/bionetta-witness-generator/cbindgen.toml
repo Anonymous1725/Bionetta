@@ -1,0 +1,8 @@
+[export]
+exclude = [
+    "FIELD_BITS",
+    "FIELD_CHAR",
+    "FIELD_CHAR_INT512",
+    "Int256",
+    "Int512"
+]

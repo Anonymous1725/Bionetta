@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = [
+    "witness_generator",
+    "traits",
+    "macro_utils",
+]
+
+[workspace.package]
+edition = "2024"
+
+[workspace.features]
+prec_track = []
+
+[profile.bench]
+inherits = "release"
+debug = true

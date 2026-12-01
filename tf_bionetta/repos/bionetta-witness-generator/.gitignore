@@ -1,0 +1,34 @@
+# Miscellaneous
+executable
+exec
+.DS_Store
+
+# Directories
+.vscode/
+__pycache__/
+debug/
+target/
+params/
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Circom files
+*.sym
+*.r1cs
+*.wtns
+
+# Logs
+*.txt
+!requirements.txt
+*.log
+*.json
+
+# C files
+*.c
+*.h
+*.cpp
+*.hpp
+*.exe

@@ -1,0 +1,13 @@
+[package]
+name = "macro_utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+traits = { path = "../traits" }
+syn = "2"
+quote = "1"
+proc-macro2 = "1"
+
+[lib]
+proc-macro = true
